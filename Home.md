@@ -2,7 +2,7 @@
 
 1. Before diving into your first project, please [install the latest version of Vagrant](https://www.vagrantup.com/docs/installation/).
 2. And because we will be using [VirtualBox](https://www.virtualbox.org/) as our provider for the getting started guide, please install that as well.
-3. Install [Ansible](http://docs.ansible.com/ansible/intro_installation.html#latest-releases-on-mac-osx) >= 2.1. We recommend the ansible version 2.1.2.0 as it's the one we know it works so far.
+3. Install [Ansible](http://docs.ansible.com/ansible/intro_installation.html#latest-releases-on-mac-osx) >= 2.1. We recommend running version 2.1.2.0 as it's the one we run.
  
 ## Setup 
 
