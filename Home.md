@@ -36,3 +36,18 @@ NOTE: You will be prompted twice. First for sudo password: **`ubuntu`** and afte
 3. Run the application:
 
         > bundle exec rails s
+
+### Frontend application setup (Node.js)
+1. Enter through SSH:
+
+        > vagrant ssh
+        > git clone https://github.com/coopdevs/katuma-web.git
+        > cd katuma-web
+
+2. Install the application dependencies:
+
+        > yarn install
+
+3. Run the application:
+
+        > NODE_HOST=0.0.0.0 yarn run dev
