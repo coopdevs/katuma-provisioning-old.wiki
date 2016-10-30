@@ -35,10 +35,4 @@ NOTE: You will be prompted twice. First for sudo password: **`ubuntu`** and afte
 
 3. Run the application:
 
-        > bundle exec rails s --binding 0.0.0.0
-
-4. Open a browser and visit the following URL:
-
-        localhost:3000
-
-In https://github.com/coopdevs/timeoverflow/blob/master/db/seeds.rb you have log in credentials as Admin `admin@example.com` `1234test` or as a User `user@example.com` `1234test`
+        > bundle exec rails s
