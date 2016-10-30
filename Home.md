@@ -50,4 +50,4 @@ NOTE: You will be prompted twice. First for sudo password: **`ubuntu`** and afte
 
 3. Run the application:
 
-        > NODE_HOST=0.0.0.0 yarn run dev
+        > NODE_HOST='0.0.0.0' yarn run dev
